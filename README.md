@@ -2,7 +2,7 @@
 
 ## About
 
-A small Python genetic algorithm that evolves random strings toward `HELLO WORLD`.
+A small Python genetic algorithm that evolves random strings toward `A TARGET` in the setting file.
 
 ## Run
 
