@@ -1,5 +1,7 @@
 # Evolving Alphabet
 
+## About
+
 A small Python genetic algorithm that evolves random strings toward `HELLO WORLD`.
 
 ## Run
